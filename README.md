@@ -82,32 +82,6 @@
 
 ---
 
-### Engineering Principles
-
-```ts
-const principles = {
-  security: "RLS-first. Never trust the client.",
-  types:    "Strict TypeScript + Zod at every boundary.",
-  scale:    "Multi-tenant from day one.",
-  design:   "If it isn't usable, it isn't done.",
-};
-```
-
----
-
-### GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kalana8&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kalana8&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kalana8&theme=github-compact&hide_border=true&bg_color=0d1117"/>
-</p>
-
----
-
 <p align="center">
   <b>Have a SaaS or product idea?</b> Let's build it → <a href="https://kalanakavinda.com">kalanakavinda.com</a>
 </p>
