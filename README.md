@@ -1,97 +1,32 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img alt="Kalana, spelled out in a GitHub contribution graph" src="./assets/banner-light.svg" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-still.webp">
+  <img alt="Kalana Kavinda. Designs it. Builds it. Ships it." src="./assets/hero.webp" width="100%">
 </picture>
 
-# Hi, I'm Kalana Kavinda
+**Full stack engineer and UI/UX designer in Kurunegala, Sri Lanka.** I build SaaS platforms, marketplaces and websites end to end for clients in Australia, Belgium and Sri Lanka. Founder of Web Celestia Studio.
 
-I build for the web, mostly in **JavaScript** and **TypeScript**, from the interface through to the database.
+[Portfolio](https://kalanakavinda.com) · [LinkedIn](https://www.linkedin.com/in/kalana-kavinda/) · [Résumé](https://kalanakavinda.com/resume.pdf) · [Email](mailto:info@kalanakavinda.com)
 
-[Browse my repositories →](https://github.com/kalana8?tab=repositories)
+## Now showing
 
-<!-- PROJECTS: fill in, then delete this line and the closing arrow line below to show the section.
+<a href="https://assolar.be"><img alt="Assolar: a sun setting behind rows of solar panels" src="./assets/assolar.webp" width="100%"></a>
 
-## Selected work
+**[Assolar](https://assolar.be)** is the website of a solar energy company in Belgium.
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [**project-one**](https://github.com/kalana8/project-one) | One sentence on the problem it solves | Next.js, PostgreSQL |
-| [**project-two**](https://github.com/kalana8/project-two) | One sentence on the problem it solves | React, Node.js |
+<a href="https://tripyou.lk"><img alt="TripYou: a lantern-lit route across mountains under a full moon" src="./assets/tripyou.webp" width="100%"></a>
 
--->
+**[TripYou](https://tripyou.lk)** is a travel and tour booking platform in Sri Lanka.
 
-## What I work with
+<img alt="Auzichat: two chat bubbles lit from behind" src="./assets/auzichat.webp" width="100%">
 
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,python,java,cpp,php&theme=dark">
-        <img height="40" alt="JavaScript, TypeScript, Python, Java, C++, PHP" src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,php&theme=light">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,html,css&theme=dark">
-        <img height="40" alt="React, Next.js, Tailwind CSS, Bootstrap, HTML5, CSS3" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,html,css&theme=light">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express&theme=dark">
-        <img height="40" alt="Node.js, Express" src="https://skillicons.dev/icons?i=nodejs,express&theme=light">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Data</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=dark">
-        <img height="40" alt="PostgreSQL, MySQL, MongoDB, Redis, SQLite" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite&theme=light">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Cloud &amp; DevOps</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins&theme=dark">
-        <img height="40" alt="Docker, Kubernetes, AWS, Google Cloud, Azure, Jenkins" src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,jenkins&theme=light">
-      </picture>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools</b></td>
-    <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite&theme=dark">
-        <img height="40" alt="Git, VS Code, Figma, Postman, Webpack, Vite" src="https://skillicons.dev/icons?i=git,vscode,figma,postman,webpack,vite&theme=light">
-      </picture>
-    </td>
-  </tr>
-</table>
+**Auzichat** is a personal messaging app for Australia.
+
+[Browse all repositories →](https://github.com/Kalana8?tab=repositories)
+
+## Credits
+
+<img alt="Languages: TypeScript, JavaScript, Python, PHP, Java, C++. Interface: Next.js, React, Tailwind CSS, Framer Motion, GSAP. Mobile: React Native, Expo, NativeWind, Zustand. Backend: Node.js, Express, FastAPI, Supabase, Drizzle ORM. Data: PostgreSQL, MySQL, MongoDB, Redis, SQLite. Cloud: AWS, Google Cloud, Docker, Cloudflare Workers, Vercel. Voice and AI: Pipecat, LiveKit, Deepgram, ElevenLabs, Gemini API. Design: Figma." src="./assets/credits.webp" width="100%">
 
 ## Showing up
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=kalana8&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&stroke=30363D">
-    <img alt="Total contributions, current streak and longest streak for kalana8" src="https://streak-stats.demolab.com/?user=kalana8&hide_border=true&background=FFFFFF&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=59636E&dates=59636E&stroke=D1D9E0">
-  </picture>
-</p>
-
-<!-- CONTACT: add your real links, then delete this line and the closing arrow line below to show the section.
-
-## Get in touch
-
-[LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com)
-
--->
+<img alt="Total contributions, current streak and longest streak for Kalana8" src="https://streak-stats.demolab.com/?user=kalana8&hide_border=true&background=05040A&ring=8B5CF6&fire=C4B5FD&currStreakNum=F3EEFF&sideNums=F3EEFF&currStreakLabel=C4B5FD&sideLabels=A99BD0&dates=8A7FA8&stroke=2A2140&card_width=846" width="100%">
